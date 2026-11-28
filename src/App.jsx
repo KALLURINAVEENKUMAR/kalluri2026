@@ -529,7 +529,6 @@ gpa: ${education.gpa}`}</pre>
               <div className="contact-info">
                 <p>Hiring, collaborating, or have an integration problem to solve? Ping me.</p>
                 <button className="copy" onClick={copyEmail}>{profile.email} <em>{copied ? "[copied]" : "[copy]"}</em></button>
-                <a href={`tel:${profile.phone}`}>{profile.phone}</a>
                 <span>{profile.location}</span>
               </div>
               <form onSubmit={send} aria-busy={sending}>

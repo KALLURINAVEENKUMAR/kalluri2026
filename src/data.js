@@ -1,3 +1,5 @@
+import photo from "./Naveen.jpeg";
+
 export const profile = {
   name: "NaveenKumar Kalluri",
   roles: [
@@ -9,9 +11,8 @@ export const profile = {
   tagline:
     "I build real-time, resilient integrations that connect higher-education ERPs with the cloud — cutting manual work by 80%.",
   location: "Bangalore, India",
-  photo: "photo.jpg", // put your photo at public/photo.jpg
+  photo,
   email: "naveenkumarkalluri341@gmail.com",
-  phone: "+91-7032101914",
   links: {
     linkedin: "https://www.linkedin.com/in/naveenkumar-kalluri-3b7709224/",
     github: "https://github.com/naveenkalluri1?tab=repositories",

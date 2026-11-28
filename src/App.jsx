@@ -191,17 +191,20 @@ export default function App() {
     } catch (error) {
       console.warn("Unable to read theme preference:", error);
     }
-    return matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    return "dark";
   });
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
+  }, [theme]);
+  const toggleTheme = () => setTheme((current) => {
+    const next = current === "dark" ? "light" : "dark";
     try {
-      localStorage.setItem("theme", theme);
+      localStorage.setItem("theme", next);
     } catch (error) {
       console.warn("Unable to save theme preference:", error);
     }
-  }, [theme]);
-  const toggleTheme = () => setTheme((current) => current === "dark" ? "light" : "dark");
+    return next;
+  });
   const role = useTypewriter(profile.roles);
   const [active, setActive] = useState("about");
   const [progress, setProgress] = useState(0);

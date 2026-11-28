@@ -17,18 +17,15 @@ The initial theme follows the system preference; manual choices are saved locall
 On smaller screens, the header menu button opens all six section links. Selecting
 a link, tapping outside, or pressing Escape closes the menu.
 
-## Vercel
+## GitHub Pages deployment
 
-Import this GitHub repository into Vercel and use these settings:
+The `main` branch automatically builds and deploys the site to GitHub Pages.
+To enable deployment, open the repository's **Settings → Pages**, then set
+**Build and deployment → Source** to **GitHub Actions**. The first deployment
+runs on the next push to `main` (or from the Actions tab using **Run workflow**).
 
-- Framework preset: **Vite**
-- Root directory: repository root (`.`)
-- Build command: `npm run build`
-- Output directory: `dist`
-- Install command: `npm ci`
-
-Vercel builds and publishes the site on each push. No GitHub Pages workflow
-or custom Vercel configuration file is required.
+Once the workflow succeeds, the site is available at
+https://kallurinaveenkumar.github.io/kalluri2026/.
 
 ## Contact form
 
